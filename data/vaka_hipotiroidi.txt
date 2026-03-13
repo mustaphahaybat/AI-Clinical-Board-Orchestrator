@@ -1,0 +1,19 @@
+PATIENT SUMMARY
+Age: 58-year-old female
+Chief Complaint: Progressive fatigue, 8 kg weight gain over 6 months, and cold intolerance.
+
+HISTORY OF PRESENT ILLNESS:
+The patient reports significant constipation and dry skin. No history of chest pain or dyspnea. 
+She has been diagnosed with hyperlipidemia 2 years ago.
+
+CURRENT MEDICATIONS:
+1. Atorvastatin 40 MG Oral Tablet
+2. Lisinopril 10 MG Oral Tablet
+
+PHYSICAL EXAM:
+HR: 58 bpm, BP: 138/88 mmHg, BMI: 31.
+Skin is dry, hair is brittle. Thyroid is diffusely enlarged but non-tender.
+
+LABORATORY RESULTS:
+TSH: 18.4 mIU/L (High), Free T4: 0.5 ng/dL (Low). 
+Total Cholesterol: 268 mg/dL.
