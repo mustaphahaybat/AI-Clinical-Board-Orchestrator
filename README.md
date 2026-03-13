@@ -26,14 +26,14 @@ This system moves beyond linear AI responses by implementing a **Map-Reduce** st
 - API Keys for **Groq** and **OpenAI**.
 
 ### 2. Setup
-```bash
+bash
 git clone [https://github.com/YOUR_USERNAME/AI-Clinical-Board-Orchestrator.git](https://github.com/YOUR_USERNAME/AI-Clinical-Board-Orchestrator.git)
 cd AI-Clinical-Board-Orchestrator
 cp .env.example .env
 # Edit .env with your API keys
 
 ### 3. Launch
-```Bash
+Bash
 docker-compose up --build
 
 **UI:** http://localhost:8501
